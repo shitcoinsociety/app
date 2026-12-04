@@ -54,7 +54,7 @@ group :test do
   gem "puma", ">= 5.0"
 end
 
-gem "inertia_rails", "~> 3.23"
+gem "inertia_rails", "~> 3.24"
 gem "vite_rails", "~> 3.11"
 
 gem "itsi", "~> 0.2.27"
